@@ -99,7 +99,7 @@ def create_consumer(
 
 def main():
     # Configuration
-    BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP', 'stream.unusualwhales.com:9095')
+    BOOTSTRAP_SERVERS = os.getenv('KAFKA_BOOTSTRAP', 'stream.unusualwhales.com:9083')
     TOPIC = os.getenv('KAFKA_TOPIC', 'your-topic-name')
     GROUP_ID = os.getenv('KAFKA_GROUP_ID', f'python-consumer-{os.getpid()}')  # Unique group per process
     USERNAME = os.getenv('KAFKA_USERNAME', 'your-username')
