@@ -28,6 +28,7 @@ message OptionTrade {
   string vega = 27;
   string rho = 28;
   string theo = 29;
+  string upstream_cond_details = 30;
   string exchange = 32;
   int64 ask_vol = 33;
   int64 bid_vol = 34;
