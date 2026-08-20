@@ -1,0 +1,10 @@
+# Applies to this directory and every example below it.
+# Keeping it here rather than at the repo root means each example can still
+# commit its own sample output, which several of them deliberately do.
+
+# API tokens. Never commit these.
+.env
+.env.local
+
+# ...but the template is meant to be committed.
+!.env.example

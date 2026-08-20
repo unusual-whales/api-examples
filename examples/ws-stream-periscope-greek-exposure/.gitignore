@@ -1,0 +1,15 @@
+# The token is already covered by examples/.gitignore, one level up.
+
+# Local virtual environment
+.venv/
+
+# The Parquet store. Hundreds of MB per trading day, so it does not ship.
+data/
+
+# Rotated logs. The current periscope_greek_exposure.log is committed as
+# sample output, matching the sibling examples.
+*.log.[0-9]
+
+# Python bytecode
+__pycache__/
+*.pyc

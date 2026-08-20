@@ -1,0 +1,69 @@
+2026-08-20 08:00:52,350|periscope_greek_exposure|INFO|============================================================
+2026-08-20 08:00:52,350|periscope_greek_exposure|INFO|Starting Periscope Greek Exposure Websocket Streamer
+2026-08-20 08:00:52,351|periscope_greek_exposure|INFO|============================================================
+2026-08-20 08:00:52,352|periscope_greek_exposure|INFO|Storage ready at data\parquet
+2026-08-20 08:00:52,352|periscope_greek_exposure|INFO|Connecting to websocket... (attempt 1)
+2026-08-20 08:00:52,620|periscope_greek_exposure|INFO|Connected to websocket
+2026-08-20 08:00:52,620|periscope_greek_exposure|INFO|Joined channel: periscope
+2026-08-20 08:00:52,662|periscope_greek_exposure|DEBUG|Skipped non-data message: {'response': {}, 'status': 'ok'}
+2026-08-20 08:01:11,666|periscope_greek_exposure|DEBUG|Chunk: XSP snapshot 1787230800000 rows=1024 total_rows=4149 has_more=True
+2026-08-20 08:01:11,695|periscope_greek_exposure|DEBUG|Chunk: XSP snapshot 1787230800000 rows=1024 total_rows=4149 has_more=True
+2026-08-20 08:01:11,714|periscope_greek_exposure|DEBUG|Chunk: XSP snapshot 1787230800000 rows=1024 total_rows=4149 has_more=True
+2026-08-20 08:01:11,727|periscope_greek_exposure|DEBUG|Chunk: XSP snapshot 1787230800000 rows=1024 total_rows=4149 has_more=True
+2026-08-20 08:01:11,733|periscope_greek_exposure|DEBUG|Chunk: XSP snapshot 1787230800000 rows=53 total_rows=4149 has_more=False
+2026-08-20 08:01:11,733|periscope_greek_exposure|INFO|CADENCE: XSP first completed snapshot of this run
+2026-08-20 08:01:11,734|periscope_greek_exposure|INFO|Completed XSP snapshot 1787230800000: 4149 rows, 5 chunk(s), assembled in 0.1s
+2026-08-20 08:01:11,749|periscope_greek_exposure|INFO|Wrote 4149 rows to data\parquet\snapshot_date=2026-08-20\ticker=XSP\hour=13\s1787230800000.parquet (108 KB)
+2026-08-20 08:01:11,754|periscope_greek_exposure|DEBUG|Chunk: NANOS snapshot 1787230800000 rows=36 total_rows=36 has_more=False
+2026-08-20 08:01:11,755|periscope_greek_exposure|INFO|CADENCE: NANOS first completed snapshot of this run
+2026-08-20 08:01:11,756|periscope_greek_exposure|INFO|Completed NANOS snapshot 1787230800000: 36 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:01:11,763|periscope_greek_exposure|INFO|Wrote 36 rows to data\parquet\snapshot_date=2026-08-20\ticker=NANOS\hour=13\s1787230800000.parquet (4 KB)
+2026-08-20 08:01:11,769|periscope_greek_exposure|DEBUG|Chunk: VIX snapshot 1787230800000 rows=130 total_rows=130 has_more=False
+2026-08-20 08:01:11,770|periscope_greek_exposure|INFO|CADENCE: VIX first completed snapshot of this run
+2026-08-20 08:01:11,770|periscope_greek_exposure|INFO|Completed VIX snapshot 1787230800000: 130 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:01:11,778|periscope_greek_exposure|INFO|Wrote 130 rows to data\parquet\snapshot_date=2026-08-20\ticker=VIX\hour=13\s1787230800000.parquet (6 KB)
+2026-08-20 08:01:11,786|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,795|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,806|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,816|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,825|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,833|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,840|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,847|periscope_greek_exposure|INFO|Compacted 2026-08-20/NANOS/hour=12: 51 files -> hour.parquet (1836 rows, 5 KB)
+2026-08-20 08:01:11,848|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,855|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,863|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,871|periscope_greek_exposure|DEBUG|Chunk: SPX snapshot 1787230800000 rows=1024 total_rows=16386 has_more=True
+2026-08-20 08:01:11,904|periscope_greek_exposure|INFO|CADENCE: SPX first completed snapshot of this run
+2026-08-20 08:01:11,933|periscope_greek_exposure|INFO|Completed SPX snapshot 1787230800000: 16386 rows, 17 chunk(s), assembled in 0.1s
+2026-08-20 08:01:11,987|periscope_greek_exposure|INFO|Wrote 16386 rows to data\parquet\snapshot_date=2026-08-20\ticker=SPX\hour=13\s1787230800000.parquet (301 KB)
+2026-08-20 08:01:12,120|periscope_greek_exposure|INFO|Compacted 2026-08-20/SPX/hour=12: 51 files -> hour.parquet (835688 rows, 5678 KB)
+2026-08-20 08:01:12,198|periscope_greek_exposure|INFO|Compacted 2026-08-20/VIX/hour=12: 51 files -> hour.parquet (6558 rows, 110 KB)
+2026-08-20 08:01:12,353|periscope_greek_exposure|INFO|Compacted 2026-08-20/XSP/hour=12: 51 files -> hour.parquet (211607 rows, 2809 KB)
+2026-08-20 08:02:11,713|periscope_greek_exposure|INFO|CADENCE: NANOS gap 60.0s wall clock, 60.0s by payload timestamp
+2026-08-20 08:02:11,713|periscope_greek_exposure|INFO|Completed NANOS snapshot 1787230860000: 36 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:02:11,720|periscope_greek_exposure|INFO|Wrote 36 rows to data\parquet\snapshot_date=2026-08-20\ticker=NANOS\hour=13\s1787230860000.parquet (4 KB)
+2026-08-20 08:02:11,781|periscope_greek_exposure|INFO|CADENCE: SPX gap 59.9s wall clock, 60.0s by payload timestamp
+2026-08-20 08:02:11,784|periscope_greek_exposure|INFO|Completed SPX snapshot 1787230860000: 16386 rows, 17 chunk(s), assembled in 0.1s
+2026-08-20 08:02:11,810|periscope_greek_exposure|INFO|Wrote 16386 rows to data\parquet\snapshot_date=2026-08-20\ticker=SPX\hour=13\s1787230860000.parquet (302 KB)
+2026-08-20 08:02:11,814|periscope_greek_exposure|INFO|CADENCE: VIX gap 60.0s wall clock, 60.0s by payload timestamp
+2026-08-20 08:02:11,815|periscope_greek_exposure|INFO|Completed VIX snapshot 1787230860000: 130 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:02:11,822|periscope_greek_exposure|INFO|Wrote 130 rows to data\parquet\snapshot_date=2026-08-20\ticker=VIX\hour=13\s1787230860000.parquet (6 KB)
+2026-08-20 08:02:11,834|periscope_greek_exposure|INFO|CADENCE: XSP gap 60.1s wall clock, 60.0s by payload timestamp
+2026-08-20 08:02:11,835|periscope_greek_exposure|INFO|Completed XSP snapshot 1787230860000: 4149 rows, 5 chunk(s), assembled in 0.0s
+2026-08-20 08:02:11,848|periscope_greek_exposure|INFO|Wrote 4149 rows to data\parquet\snapshot_date=2026-08-20\ticker=XSP\hour=13\s1787230860000.parquet (109 KB)
+2026-08-20 08:03:11,703|periscope_greek_exposure|INFO|CADENCE: SPX gap 59.9s wall clock, 60.0s by payload timestamp
+2026-08-20 08:03:11,708|periscope_greek_exposure|INFO|Completed SPX snapshot 1787230920000: 16386 rows, 17 chunk(s), assembled in 0.0s
+2026-08-20 08:03:11,735|periscope_greek_exposure|INFO|Wrote 16386 rows to data\parquet\snapshot_date=2026-08-20\ticker=SPX\hour=13\s1787230920000.parquet (298 KB)
+2026-08-20 08:03:11,748|periscope_greek_exposure|INFO|CADENCE: XSP gap 59.9s wall clock, 60.0s by payload timestamp
+2026-08-20 08:03:11,750|periscope_greek_exposure|INFO|Completed XSP snapshot 1787230920000: 4149 rows, 5 chunk(s), assembled in 0.0s
+2026-08-20 08:03:11,761|periscope_greek_exposure|INFO|Wrote 4149 rows to data\parquet\snapshot_date=2026-08-20\ticker=XSP\hour=13\s1787230920000.parquet (108 KB)
+2026-08-20 08:03:11,762|periscope_greek_exposure|INFO|CADENCE: VIX gap 59.9s wall clock, 60.0s by payload timestamp
+2026-08-20 08:03:11,762|periscope_greek_exposure|INFO|Completed VIX snapshot 1787230920000: 130 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:03:11,773|periscope_greek_exposure|INFO|Wrote 130 rows to data\parquet\snapshot_date=2026-08-20\ticker=VIX\hour=13\s1787230920000.parquet (6 KB)
+2026-08-20 08:03:11,774|periscope_greek_exposure|INFO|CADENCE: NANOS gap 60.1s wall clock, 60.0s by payload timestamp
+2026-08-20 08:03:11,774|periscope_greek_exposure|INFO|Completed NANOS snapshot 1787230920000: 36 rows, 1 chunk(s), assembled in 0.0s
+2026-08-20 08:03:11,779|periscope_greek_exposure|INFO|Wrote 36 rows to data\parquet\snapshot_date=2026-08-20\ticker=NANOS\hour=13\s1787230920000.parquet (4 KB)
+2026-08-20 08:03:37,344|periscope_greek_exposure|INFO|Received signal 2, initiating graceful shutdown...
+2026-08-20 08:03:41,894|periscope_greek_exposure|INFO|Shutting down gracefully...
+2026-08-20 08:03:41,894|periscope_greek_exposure|INFO|============================================================

@@ -13,6 +13,10 @@ A collection of heavily-commented sample scripts and notebooks demonstrating how
 - `examples/ws-stream-spot-greeks-by-strike-by-expiry`
 - This python scripts connects to a few `gex_strike_expiry:{ticker}` websocket channels and streams all spot greek exposures (by strike and by expiry) to a buffer then flushing to the DuckDB database once every 500 records or every 10 seconds, whichever comes first. The folder contains example output files as well.
 
+### Websocket: How to stream periscope greek exposure to a partitioned Parquet store
+- `examples/ws-stream-periscope-greek-exposure`
+- This python script connects to the `periscope` websocket channel, reassembles each snapshot from the several messages it arrives in, and writes one Parquet file per snapshot into a Hive-partitioned store, compacting each closed hour into a single file. Because Parquet takes no lock, you can query the data with DuckDB **while the stream is still running**. The folder contains the DuckDB views and example output files as well.
+
 ### Websocket: How to stream flow alerts into a local SQLite database
 - `examples/ws-stream-flow-alerts-to-sqlite`
 - This python script connects to the `flow-alerts` websocket channel and streams all Flow Alerts to a buffer and flushing to a SQLite database once per second. The folder contains example output files as well.
