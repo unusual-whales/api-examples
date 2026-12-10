@@ -231,8 +231,8 @@ class UnusualWhalesClient extends EventEmitter {
         const uri = `wss://api.unusualwhales.com/socket?token=${uwApiToken}`;
         
         return new Promise((resolve, reject) => {
-            // Create new WebSocket connection
-            this.#ws = new WebSocket(uri);
+            // Create new WebSocket connection with permessage-deflate compression
+            this.#ws = new WebSocket(uri, { perMessageDeflate: true });
             
             // Set up timeout to prevent hanging forever
             const connectionTimeout = setTimeout(() => {
