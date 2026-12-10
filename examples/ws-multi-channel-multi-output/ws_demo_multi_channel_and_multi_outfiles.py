@@ -139,8 +139,8 @@ async def connect_websocket():
         aiofiles.open(out_file_flowalerts, 'a') as f_flowalerts,
     ):
         try:
-            # Establish WebSocket connection
-            async with websockets.connect(uri) as ws:
+            # Establish WebSocket connection with permessage-deflate compression
+            async with websockets.connect(uri, compression='deflate') as ws:
                 # List of channels we want to join
                 channels = [
                     {'channel': 'option_trades:TSLA', 'msg_type': 'join'},

@@ -30,7 +30,7 @@ That view is needed anyway, to absorb duplicate snapshots after a reconnect repl
 ## The channel
 
 ```
-websocat "wss://api.unusualwhales.com/socket?token={MY_API_TOKEN}"
+wscat -c "wss://api.unusualwhales.com/socket?token={MY_API_TOKEN}"
 {"channel": "periscope", "msg_type": "join"}
 ```
 

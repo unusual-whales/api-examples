@@ -292,7 +292,7 @@ async def connect_websocket():
     message_buffer = []
 
     try:
-        async with websockets.connect(uri) as ws:
+        async with websockets.connect(uri, compression="deflate") as ws:
             # List of websocket channels we want to join
             channels = [
                 {"channel": "flow-alerts", "msg_type": "join"},

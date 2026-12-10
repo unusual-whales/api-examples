@@ -418,7 +418,7 @@ async def connect_and_stream(logger: logging.Logger) -> None:
         try:
             logger.info(f"Connecting to websocket... (attempt {reconnect_attempts + 1})")
             
-            async with websockets.connect(ws_url) as websocket:
+            async with websockets.connect(ws_url, compression="deflate") as websocket:
                 logger.info("Connected to websocket")
                 reconnect_attempts = 0  # Reset on successful connection
 
